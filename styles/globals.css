@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FAF8F5;
+    color: #3D2410;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-koffie-bruin text-white px-6 py-3 rounded-lg font-semibold hover:bg-koffie-donker transition-colors;
+  }
+  .btn-secondary {
+    @apply border-2 border-koffie-bruin text-koffie-bruin px-6 py-3 rounded-lg font-semibold hover:bg-koffie-licht transition-colors;
+  }
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-koffie-licht p-6;
+  }
+}
+
+@media print {
+  nav, .no-print, button { display: none !important; }
+  body { background: white; }
+}
